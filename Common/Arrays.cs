@@ -2,7 +2,7 @@
 
 public static class Arrays
 {
-    public static IEnumerable<Tuple<int, int>> GetNeighbours(int i, int j, int size)
+    public static IEnumerable<Tuple<int, int>> GetNeighbours2D(int i, int j, int size)
     {
         if (i >= size || j >= size || i < 0 || j < 0)
         {

@@ -64,7 +64,7 @@ public sealed class Day03 : Solver
 
                 number = number * 10 + ParseExtensions.ParseDigit(symbol);
 
-                foreach (var neighbourPosition in Arrays.GetNeighbours(i, j, size))
+                foreach (var neighbourPosition in Arrays.GetNeighbours2D(i, j, size))
                 {
                     var neighbour = schematic[neighbourPosition.Item1, neighbourPosition.Item2];
 
