@@ -27,4 +27,25 @@ public static class Arrays
             }
         }
     }
+
+    public static List<List<int>> ReadSharpDotArray(StreamReader streamReader)
+    {
+        var result = new List<List<int>>();
+
+        var i = 0;
+        while (!streamReader.EndOfStream)
+        {
+            var line = streamReader.ReadLine();
+            result.Add(new List<int>(line!.Length));
+
+            foreach (var c in line)
+            {
+                result[i].Add(c == '#' ? 1 : 0);
+            }
+
+            i++;
+        }
+        
+        return result;
+    }
 }
