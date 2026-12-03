@@ -69,31 +69,10 @@ public sealed class Day03 : Solver
                 {
                     continue;
                 }
-
-                // normal 
-                for (var column2 = column + 1; column2 < forest[row].Count; column2++)
-                {
-                    if (forest[row][column2] == 0)
-                    {
-                        continue;
-                    }
-                    
-                    var squareSize = column2 - column;
-                    if (row + squareSize >= forest.Count)
-                    {
-                        break;
-                    }
-                    
-                    if (forest[row + squareSize][column] + forest[row + squareSize][column2] == 2)
-                    {
-                        result++;
-                    }
-                }
                 
-                // rotated
                 for (var row2 = row + 1; row2 < forest.Count; row2++)
                 {
-                    for (var column2 = 0; column2 < column; column2++)
+                    for (var column2 = 0; column2 <= column; column2++)
                     {
                         if (forest[row2][column2] == 0)
                         {
